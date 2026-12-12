@@ -1,0 +1,6 @@
+{
+  "name": "Medical Triage Calibration & Abstention",
+  "description": "End-to-end Python 3.11 study of probability calibration, split/Mondrian conformal prediction, and cost-sensitive abstention in a medical triage classifier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
